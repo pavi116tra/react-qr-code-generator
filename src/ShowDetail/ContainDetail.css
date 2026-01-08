@@ -1,0 +1,10 @@
+.app-css{
+    width:80%;
+    min-height:40%; 
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    background-color: deepskyblue;
+}
+
+/* min-height --->is to ajust the height  */

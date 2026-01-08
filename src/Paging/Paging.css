@@ -1,0 +1,40 @@
+.header{
+    width:100%;
+    height:10%;
+    background-color:crimson;
+     text-align: center;
+}
+.content{
+    width:100%;
+    height:78%;
+    background-color: cyan;
+    display: flex;
+}
+.Nav{
+    width: 150px;
+    height:103%;
+    background-color: cadetblue;
+    text-align: center;
+    flex-shrink: 0;
+}
+.Main{
+    width:82%;
+    height:100%;
+    background-color: chartreuse;
+    text-align: center;
+    flex-grow: 1;
+
+}
+.sidebar{
+       width: 150px;
+    height:100%;
+    background-color: cadetblue;
+    text-align: center;
+    flex-shrink: 0;
+}
+.footer{
+    width:100%;
+    height:12%;
+    background-color: blue;
+    text-align: center;
+}

@@ -1,0 +1,45 @@
+.whole{
+  width:37%;
+  height:25%;
+  background-color: white;
+  border-radius: 15px;
+  display:flex;
+  align-items: center;
+  justify-content: center;
+}
+.whole-inside{
+  width:82%;
+  height:85%;
+  /* background-color: cornsilk; */
+}
+.whole-inside h2
+{
+  width:100%;
+  height:17%;
+  /* background-color: aquamarine; */
+  text-align: center;
+}
+.butoon{
+  width:100%;
+  height:55%;
+  /* background-color: cadetblue; */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap:5%;
+}
+.incre{
+  width:20%;
+  height:35%;
+  background-color: greenyellow;
+}
+.Decre{
+  width:20%;
+  height:35%;
+  background-color: greenyellow;
+}
+.Reset{
+  width:20%;
+  height:35%;
+  background-color: greenyellow;
+}

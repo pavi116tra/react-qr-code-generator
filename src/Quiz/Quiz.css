@@ -1,0 +1,132 @@
+.container{
+    width:40%;
+    height:75%;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.container-content{
+    width:90%;
+    height:95%;
+    /* background-color: bisque; */
+}
+.container-content hr{
+    height:2px;
+    border:none;
+    background:#707070;
+}
+.container-content h2{
+    width:100%;
+    height:13%;
+    /* background-color: aqua; */
+     font-size: 23px;
+    font-weight: 400;
+}
+.container-content li{
+    display:flex;
+    align-items: center;
+    width:80%;
+    height:40px;
+     padding-left:15px;
+     border: 1px  solid #686868;
+     border-radius: 8px;
+     gap:5px;
+     margin-bottom: 10px;
+    font-size: 17px;
+    cursor: pointer;
+}
+.bt{
+    width:100%;
+    height:12%;
+    /* background-color: aquamarine; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.next-bt{
+    width:27%;
+    height:65%;
+    background-color: rgb(105, 84, 170);
+    color:white;
+    border: 1px solid white;
+     font-size: 15px;
+    font-weight: 500;
+    border-radius: 8px;
+    cursor:pointer;
+} 
+.index{
+    width:100%;
+    height: 9%;
+    /* background-color: blue; */
+    text-align: center;
+    font-size: 17px;
+}
+.container .correct{
+    background:#dffff2 ;
+    border-color:#00d397;
+}
+.container .wrong{
+    background: #FFEBEB;
+    border-color: #FF4A4A;
+}
+.rs{
+    width:20%;
+    height:9%;
+    background-color: rgb(105, 84, 170);
+    color:white;
+    border: 1px solid white;
+     font-size: 16px;
+    font-weight: 500;
+    border-radius: 15px;
+    cursor:pointer;
+}
+
+ /* .container{
+    width:640px;
+    height:100%;
+    margin:auto;
+    margin-top:150px;
+    background:white;
+    color:#262626;
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+    border-radius: 10px;
+    padding:40px 50px;
+}
+.container hr{
+    height:2px;
+    border:none;
+    background:#707070;
+}
+.container h2{
+    font-size: 27px;
+    font-weight: 500;
+}
+.container ul li{
+    display :flex;
+    align-items:center;
+    height:70px;
+    padding-left:15px;
+    border: 1px  solid #686868;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-size: 20px;
+    cursor: pointer;
+}
+.container button{
+    margin: auto;
+    width:250px;
+    height:65px;
+    background: #553f9a;
+    color:#fff;
+    font-size: 25px;
+    font-weight: 500;
+    border-radius: 8px;
+    cursor:pointer;
+}
+.container .index{
+    margin:auto;
+    font-size: 18px;
+} */
